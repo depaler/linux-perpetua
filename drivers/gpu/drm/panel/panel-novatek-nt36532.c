@@ -498,6 +498,12 @@ static const struct drm_display_mode xiaomi_modes[] = {
 	}, {
 		DRM_MODE("1800x2880", DRM_MODE_TYPE_DRIVER,
 			 785245, 1800, 2000, 2004, 2096, 0,
+			 2880, 3947, 3949, 4163, 0, 0),
+		.width_mm = 148,
+		.height_mm = 237,
+	}, {
+		DRM_MODE("1800x2880", DRM_MODE_TYPE_DRIVER,
+			 785245, 1800, 2000, 2004, 2096, 0,
 			 2880, 6028, 6030, 6244, 0, 0),
 		.width_mm = 148,
 		.height_mm = 237,
